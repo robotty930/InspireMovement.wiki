@@ -7,4 +7,5 @@
 ![コメント 2020-06-29 073250](https://user-images.githubusercontent.com/67456219/85960038-539d1000-b9db-11ea-893d-c773dbda7429.png)  
 4.このファイルにある「InspireMovement.exe」もしくはそのショートカットをダブルクリックすると起動します。  
 ![コメント 2020-06-29 073307](https://user-images.githubusercontent.com/67456219/85960081-ab3b7b80-b9db-11ea-8b86-a338a1af713d.png)  
-  
+このファイルにあるショートカットをデスクトップに持ってくると、次回以降は起動するのが楽になると思います。  
+![コメント 2020-06-29 074043](https://user-images.githubusercontent.com/67456219/85960105-e8077280-b9db-11ea-88b5-8036a0d9fcfe.png)
